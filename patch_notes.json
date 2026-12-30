@@ -1,6 +1,38 @@
 {
   "entries": [
     {
+      "version": "0.2.0",
+      "date": "2026-12-30",
+      "title": "Lanterns over the Wilds",
+      "changes": [
+        "This version does not play together with 0.1.x. Everyone in a world needs 0.2.0.",
+        "Everything new from Elmiral up to version 0.26.0 is now in the Wilds.",
+        "A new look: every window, the HUD and the hero selection by the lantern lake, 18 redrawn bosses, new grounds for every land and 403 new item icons.",
+        "New sounds for every specialization, foe and window, and every zone boss has its own music.",
+        "80 new talents, five new class sets, eleven new legendary effects, and treasures that only one boss carries.",
+        "Bosses fight harder in their second half, and some foes carry the touch of their land.",
+        "Lantern Cross has been rebuilt: townsfolk with daily errands, the Star Forge, festivals, and your own room at the inn that other players can visit.",
+        "Rain and snow fall on the town and on the Lantern Woods. During Winterfest the snow lies all around the town.",
+        "Eight lore stones stand in the wilds. Each one waits beside a remote chest.",
+        "Materials have their own pouch, achievements pay rewards, and potions restore a share of your life.",
+        "Quick chat (V) sends short calls that every player reads in their own language."
+      ],
+      "title_de": "Laternen über der Wildnis",
+      "changes_de": [
+        "Diese Version spielt nicht mit 0.1.x zusammen. Alle in einer Welt brauchen 0.2.0.",
+        "Alles Neue aus Elmiral bis Version 0.26.0 steckt jetzt auch in Wilds.",
+        "Neues Aussehen: alle Fenster, die Anzeige im Spiel und die Heldenauswahl am Laternensee, 18 neu gezeichnete Bosse, neue Böden für jedes Land und 403 neue Item-Bilder.",
+        "Neue Klänge für jede Spezialisierung, jeden Gegner und jedes Fenster, und jeder Zonenboss hat eigene Musik.",
+        "80 neue Talente, fünf neue Klassensets, elf neue legendäre Effekte und Schätze, die nur ein einziger Boss trägt.",
+        "Bosse kämpfen in der zweiten Hälfte härter, und manche Gegner tragen die Kraft ihres Landes in sich.",
+        "Lantern Cross ist neu gebaut: Bewohner mit eigenem Alltag, die Sternenschmiede, Feste und dein eigenes Zimmer im Gasthaus, das Mitspieler besuchen können.",
+        "Regen und Schnee fallen auf die Stadt und den Laternenwald. Zum Winterfest liegt rund um die Stadt Schnee.",
+        "Acht Schriftsteine stehen in der Wildnis. Jeder wartet neben einer abgelegenen Truhe.",
+        "Materialien haben einen eigenen Beutel, Erfolge bringen Belohnungen, und Tränke heilen einen Anteil deines Lebens.",
+        "Der Schnellchat (V) schickt kurze Rufe, die jeder Mitspieler in seiner eigenen Sprache liest."
+      ]
+    },
+    {
       "version": "0.1.2",
       "date": "2026-12-30",
       "title": "Straight into the world",
