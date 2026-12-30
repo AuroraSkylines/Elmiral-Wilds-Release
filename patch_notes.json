@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "version": "0.3.0",
+      "date": "2026-12-30",
+      "title": "Open Roads",
+      "changes": [
+        "This version does not play together with 0.2.0. Everyone in a world needs 0.3.0.",
+        "No more portals: the gates in Lantern Cross, the town portal and travelling by waystone are gone. You walk everywhere.",
+        "Waystones are now only the place where you wake up after a fall.",
+        "The Portal Square has become the North Court, an open square around the statue of Elmiral.",
+        "Lantern Cross has a new north gate with a road out into the world. Roads now leave the town on all four sides.",
+        "Passers-by without a purpose have left the town. Townsfolk with side quests are only there while they have one for you.",
+        "Playing together is simpler: Esc, then Party. Open your world there, and Invite Friends opens Steam's own window.",
+        "The world tier is now chosen in the Esc menu."
+      ],
+      "title_de": "Offene Straßen",
+      "changes_de": [
+        "Diese Version spielt nicht mit 0.2.0 zusammen. Alle in einer Welt brauchen 0.3.0.",
+        "Keine Portale mehr: Die Tore in Lantern Cross, das Stadtportal und das Reisen über Wegsteine sind weg. Man läuft überallhin.",
+        "Wegsteine sind jetzt nur noch der Ort, an dem du aufwachst, wenn du gefallen bist.",
+        "Aus dem Portalplatz ist der Nordhof geworden, ein offener Platz rund um die Statue von Elmiral.",
+        "Lantern Cross hat ein neues Nordtor mit einer Straße in die Welt. Jetzt führen auf allen vier Seiten Straßen aus der Stadt.",
+        "Passanten ohne Aufgabe sind aus der Stadt verschwunden. Stadtbewohner mit Nebenquests sind nur da, solange sie eine für dich haben.",
+        "Zusammen spielen ist einfacher: Esc, dann Party. Dort öffnest du deine Welt, und „Freunde einladen“ öffnet das Fenster von Steam.",
+        "Die Weltstufe wählst du jetzt im Esc-Menü."
+      ]
+    },
+    {
       "version": "0.2.0",
       "date": "2026-12-30",
       "title": "Lanterns over the Wilds",
