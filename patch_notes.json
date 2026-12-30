@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.1.2",
+      "date": "2026-12-30",
+      "title": "Straight into the world",
+      "changes": [
+        "New main menu: plain and quick. Play, pick your hero, and you are in the world.",
+        "Open your world from the Esc menu. The list of your Steam friends opens right away, one click invites them.",
+        "An invitation accepted in the main menu lets you pick your hero first.",
+        "Fixed: your world did not open to Steam friends while a window was open."
+      ],
+      "title_de": "Direkt in die Welt",
+      "changes_de": [
+        "Neues Hauptmenü: schlicht und schnell. Spielen, Helden wählen, und du bist in der Welt.",
+        "Öffne deine Welt im Esc-Menü. Die Liste deiner Steam-Freunde kommt sofort, ein Klick lädt sie ein.",
+        "Nimmst du eine Einladung im Hauptmenü an, wählst du zuerst deinen Helden.",
+        "Behoben: Deine Welt öffnete sich nicht für Steam-Freunde, solange ein Fenster offen war."
+      ]
+    },
+    {
       "version": "0.1.1",
       "date": "2026-12-30",
       "title": "Together over Steam",
