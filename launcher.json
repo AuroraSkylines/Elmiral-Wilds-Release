@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "game": {
+    "version": "0.1.1",
+    "files": [
+      {
+        "path": "ElmiralWilds.exe",
+        "size": 105484288,
+        "sha256": "e16e73840be0c5efd61040241424844bfde840058f30c742feff3107860800b6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/ElmiralWilds.exe.gz",
+        "packed_size": 37737675,
+        "packed_sha256": "d2b966fc4593d8b8894c29e3e473666abf6e207564f55d6d5116f60380e8efd8"
+      },
+      {
+        "path": "ElmiralWilds.pck",
+        "size": 38406248,
+        "sha256": "fc899db9f3955d2f17012500e89d4cc8a7be8ae767c598ec37e8cd2198fc6357",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/ElmiralWilds.pck.gz",
+        "packed_size": 33307880,
+        "packed_sha256": "b3e874fa9f6ce4236dd4b4c64fa56a8d9d3452d4b386ff9d4b7e0e99c68f74ff"
+      },
+      {
+        "path": "LIESMICH.txt",
+        "size": 980,
+        "sha256": "e3a1ad420b66b785f831c250664ad165e13536546271490196725e8360a6ea1b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/LIESMICH.txt.gz",
+        "packed_size": 608,
+        "packed_sha256": "c8666a0f4e2a667559a6f1edf103ef93ad8eb8a9d8c7b61f2cbc9226ec9b94b3"
+      },
+      {
+        "path": "Server starten.bat",
+        "size": 291,
+        "sha256": "ade244c5e95584361219de0cafec2c4deb82c686757c2da81dbaa45092e9da96",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/Server%20starten.bat.gz",
+        "packed_size": 221,
+        "packed_sha256": "bb8d7504e860ffd8d3387c7148f0bf2822cf1559a99b3bb2261b371c41c52bf3"
+      },
+      {
+        "path": "libgodotsteam.windows.template_release.x86_64.dll",
+        "size": 3982336,
+        "sha256": "799e1917061854661ab53c8ef6d297366193ed495088b34f5e32a280fa4ef744",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/libgodotsteam.windows.template_release.x86_64.dll.gz",
+        "packed_size": 1253932,
+        "packed_sha256": "e7cef353d33837c1c87409e2ea1dae21ad94fc0153ff7060c31ba842f6138e07"
+      },
+      {
+        "path": "licenses/BOLDPIXELS_FONT.txt",
+        "size": 297,
+        "sha256": "d097a266e965995482cdd8c01ff138848e76c2d9acf16fe298240f21a9116243",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/licenses/BOLDPIXELS_FONT.txt.gz",
+        "packed_size": 224,
+        "packed_sha256": "cd65a49857ec86bb20729e3ea641a257594d8651c9aa63e4f6fcf9c6292d8a61"
+      },
+      {
+        "path": "licenses/GODOTSTEAM_LICENSE.txt",
+        "size": 1110,
+        "sha256": "4b72012dba000de1e0b4c0183e5ed99f4fe8e949f50e570442f692ce3995bae2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/licenses/GODOTSTEAM_LICENSE.txt.gz",
+        "packed_size": 673,
+        "packed_sha256": "d345af53b3c3a2ba069dd210b4cbdddd3833e603fde33f0f3198e6853feb742e"
+      },
+      {
+        "path": "licenses/GODOT_LICENSE.txt",
+        "size": 1201,
+        "sha256": "c032980dfb77679033f36316deccb0e2c871ce4c698360cc764a4b6599aff5c8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/licenses/GODOT_LICENSE.txt.gz",
+        "packed_size": 718,
+        "packed_sha256": "9348d367934ead96749a5b103028ea90d3559b1a1b3e957b9f410480eea46fee"
+      },
+      {
+        "path": "licenses/STEAMWORKS.txt",
+        "size": 318,
+        "sha256": "a0ecb6f7d6039b98d238b39f5ee2c58e28140a15281215ecce75252d60fe7d54",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/licenses/STEAMWORKS.txt.gz",
+        "packed_size": 224,
+        "packed_sha256": "f3f7efe7223b013b712ffe10149462f2a054e725876294b710776fa07f712189"
+      },
+      {
+        "path": "steam_api64.dll",
+        "size": 319128,
+        "sha256": "8de54d32508e216c9135b8bf025749243d44e404c1c22a8e5fe35acecabe7a9c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/steam_api64.dll.gz",
+        "packed_size": 147156,
+        "packed_sha256": "fe9032a856176546534252b83c5ca1172d4ac27dd45a599fa19bcfd3738545e0"
+      },
+      {
+        "path": "steam_appid.txt",
+        "size": 4,
+        "sha256": "66c342932aa7c18f7bf1fa212aa011069fc2e50e0c7e9e4c73fcaa6851854c47",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.1.1/steam_appid.txt.gz",
+        "packed_size": 24,
+        "packed_sha256": "ab3381593d58b786f48ff52f9f1d88b46ef59b65754f4003a8f437b346bbb503"
+      }
+    ]
+  },
+  "patch_notes_url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/patch_notes.json"
+}

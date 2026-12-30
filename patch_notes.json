@@ -1,0 +1,46 @@
+{
+  "entries": [
+    {
+      "version": "0.1.1",
+      "date": "2026-12-30",
+      "title": "Together over Steam",
+      "changes": [
+        "Playing together runs over Steam now: open your world, invite friends from the Online window or let them join from the friends list.",
+        "The Online window lists the open worlds of your Steam friends. One click and you are in.",
+        "Joining by address is still there for the local network and your own server."
+      ],
+      "title_de": "Gemeinsam über Steam",
+      "changes_de": [
+        "Zusammen spielen läuft jetzt über Steam: Öffne deine Welt, lade Freunde im Online-Fenster ein oder lass sie über die Freundesliste beitreten.",
+        "Das Online-Fenster zeigt die offenen Welten deiner Steam-Freunde. Ein Klick und du bist drin.",
+        "Der Beitritt per Adresse bleibt für das lokale Netzwerk und eigene Server."
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-30",
+      "title": "Into the Wilds",
+      "changes": [
+        "One open world instead of single dungeons: 17 zones around Lantern Cross, from level 1 to 30, connected by roads. Each zone has its own foes, chests, shrines and a zone boss.",
+        "Play together online: up to 16 players in one world. Open your own world for friends or join one by its address.",
+        "Found gear carries random values: Attack, HP, Crit, Attack speed, gold and more. The rarer the piece, the more of them.",
+        "Elite foes with special powers roam the wilds. They are harder to beat and drop better loot.",
+        "Waystones: walk up to one to wake it, then travel between them. The town portal (T) brings you home and back again.",
+        "When you fall you wake up at the nearest waystone and lose a little gold.",
+        "From time to time a zone boss ascends. The whole world is told where it is.",
+        "All classes, specializations, talents, sets, gems and pets of Elmiral are here."
+      ],
+      "title_de": "Hinaus in die Wildnis",
+      "changes_de": [
+        "Eine offene Welt statt einzelner Dungeons: 17 Zonen rund um Lantern Cross, von Stufe 1 bis 30, durch Straßen verbunden. Jede Zone hat eigene Gegner, Truhen, Schreine und einen Zonenboss.",
+        "Spielt online zusammen: bis zu 16 Spieler in einer Welt. Öffne deine eigene Welt für Freunde oder tritt einer über ihre Adresse bei.",
+        "Gefundene Ausrüstung trägt Zufallswerte: Angriff, LP, Krit, Angriffstempo, Gold und mehr. Je seltener das Stück, desto mehr davon.",
+        "Elite-Gegner mit besonderen Kräften streifen durch die Wildnis. Sie sind schwerer zu besiegen und lassen bessere Beute fallen.",
+        "Wegsteine: Geh zu einem hin, um ihn zu wecken, und reise dann zwischen ihnen. Das Stadtportal (T) bringt dich nach Hause und wieder zurück.",
+        "Wenn du fällst, erwachst du am nächsten Wegstein und verlierst etwas Gold.",
+        "Von Zeit zu Zeit steigt ein Zonenboss auf. Die ganze Welt erfährt, wo er ist.",
+        "Alle Klassen, Spezialisierungen, Talente, Sets, Edelsteine und Begleiter aus Elmiral sind dabei."
+      ]
+    }
+  ]
+}
