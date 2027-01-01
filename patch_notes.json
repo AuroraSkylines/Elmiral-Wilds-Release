@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "version": "0.5.0",
+      "date": "2027-01-01",
+      "title": "The Titan Wakes",
+      "changes": [
+        "This version does not play together with 0.4.0. Everyone in a world needs 0.5.0.",
+        "Waypoints: 8 large ones in the towns and 54 small ones out in the lands. Walk up to one to wake it.",
+        "Press E at a large waypoint and click any waypoint you have woken on the map to travel there. Small ones only take you in, not away.",
+        "After a fall you wake up at the nearest waypoint you know.",
+        "The Wilds have their own intro: short, loud, and with a titan of stone and fire. Any key skips it, and the main menu can play it again.",
+        "New main menu: the titan roars fire over the woods in a thunderstorm while the hero you played last fights off foes below. Continue takes you straight back into the world with that hero.",
+        "New hero selection and creation: your heroes stand in a ring of old stones, and their runes burn in the color of their path."
+      ],
+      "title_de": "Der Titan erwacht",
+      "changes_de": [
+        "Diese Version spielt nicht mit 0.4.0 zusammen. In einer Welt brauchen alle 0.5.0.",
+        "Wegpunkte: 8 große in den Städten und 54 kleine draußen in den Gebieten. Geh hin, um sie zu wecken.",
+        "Drück an einem großen Wegpunkt E und klick auf der Karte auf einen geweckten Wegpunkt, um dorthin zu reisen. Zu den kleinen kommst du hin, aber nicht von ihnen weg.",
+        "Nach einer Niederlage erwachst du am nächsten Wegpunkt, den du kennst.",
+        "Die Wilds haben ein eigenes Intro: kurz, laut und mit einem Titanen aus Stein und Feuer. Jede Taste überspringt es, und im Hauptmenü kannst du es noch einmal ansehen.",
+        "Neues Hauptmenü: Der Titan speit im Gewitter Feuer über die Wälder, und unten wehrt sich dein zuletzt gespielter Held gegen Gegner. „Weiterspielen“ bringt dich mit ihm direkt zurück in die Welt.",
+        "Neue Auswahl und Erstellung der Helden: Sie stehen in einem Kreis alter Steine, und die Runen brennen in der Farbe ihres Weges."
+      ]
+    },
+    {
       "version": "0.4.0",
       "date": "2027-01-01",
       "title": "A Town for Every Land",
