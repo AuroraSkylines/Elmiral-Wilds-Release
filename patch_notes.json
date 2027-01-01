@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "version": "0.7.0",
+      "date": "2027-01-01",
+      "title": "Runestones",
+      "changes": [
+        "Intro, main menu, hero selection, and creation now play in the light of the rising sun: bright sky, green woods, flowers, clouds, and sky lanterns instead of a stormy night.",
+        "Runestones: from level 30 on, foes of the high lands drop them, and the first one is a gift. Press E twice at a big waypoint and pick one of three maps, each with its own land, boss, and rules.",
+        "Nine rules, such as twice as many leaders without health potions, or an ascended boss. Every level you clear opens the next, harder one with better loot.",
+        "You have three lives and your best time is kept. Friends in your world can walk in with you from any big waypoint.",
+        "Three new world tiers: Torment, Ruin, and Titan. All foes are level 30 and far stronger, and they drop more, better gear and Abyssal pieces. Beat the Eclipse Queen to open the next tier.",
+        "Paragon is on: after level 30 your experience turns into points for lasting bonuses (character window).",
+        "Everyone in the same world needs version 0.7.0."
+      ],
+      "title_de": "Runensteine",
+      "changes_de": [
+        "Intro, Hauptmenü, Heldenauswahl und Ersteller spielen jetzt im Licht der aufgehenden Sonne: heller Himmel, grüner Wald, Blumen, Wolken und Himmelslaternen statt Gewitternacht.",
+        "Runensteine: Ab Stufe 30 lassen Gegner der hohen Gebiete sie fallen, der erste ist geschenkt. Drücke am großen Wegpunkt zweimal E und wähle eine von drei Karten, jede mit eigenem Gebiet, Boss und eigenen Regeln.",
+        "Neun Regeln, zum Beispiel doppelt so viele Anführer, dafür keine Heiltränke, oder ein aufgestiegener Boss. Jede geschaffte Stufe öffnet die nächste, schwerere mit besserer Beute.",
+        "Du hast drei Leben, und deine Bestzeit wird gemerkt. Freunde in deiner Welt können von jedem großen Wegpunkt aus mit hinein.",
+        "Drei neue Weltstufen: Qual, Untergang und Titan. Alle Gegner sind auf Stufe 30 und viel stärker, lassen aber mehr und bessere Ausrüstung und Abgrund-Teile fallen. Besiege die Finsterniskönigin, um die nächste Stufe zu öffnen.",
+        "Paragon ist an: Nach Stufe 30 wird deine Erfahrung zu Punkten für dauerhafte Boni (Charakterfenster).",
+        "Alle in derselben Welt brauchen Version 0.7.0."
+      ]
+    },
+    {
       "version": "0.6.0",
       "date": "2027-01-01",
       "title": "Into the Saddle",
