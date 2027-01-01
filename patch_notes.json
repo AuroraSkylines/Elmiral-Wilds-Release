@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.5.1",
+      "date": "2027-01-01",
+      "title": "The Hand of the Titan",
+      "changes": [
+        "New hero selection: the titan from the main menu bends down and holds your hero on its open hand. Pick another one and the fist shuts, drops, and bursts open with the next hero.",
+        "New hero creation in the same scene: all five classes and their paths with weapon, passive, dash, and skills, and your name burns on the titan's brow.",
+        "Press Play and the titan throws your hero into the world.",
+        "Works together with 0.5.0 in multiplayer."
+      ],
+      "title_de": "Die Hand des Titanen",
+      "changes_de": [
+        "Neue Heldenauswahl: Der Titan aus dem Hauptmenü beugt sich herunter und hält deinen Helden auf der offenen Hand. Wählst du einen anderen, schließt sich die Faust, fällt herab und platzt mit dem nächsten Helden wieder auf.",
+        "Neue Heldenerstellung in derselben Szene: alle fünf Klassen und ihre Wege mit Waffe, Passiv, Ausweichen und Fähigkeiten, und dein Name brennt auf der Stirn des Titanen.",
+        "Drück auf Spielen, und der Titan wirft deinen Helden in die Welt.",
+        "Funktioniert im Mehrspieler zusammen mit 0.5.0."
+      ]
+    },
+    {
       "version": "0.5.0",
       "date": "2027-01-01",
       "title": "The Titan Wakes",
