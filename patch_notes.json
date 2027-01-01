@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "1.0.0",
+      "date": "2027-01-02",
+      "title": "Playing Together",
+      "changes": [
+        "Shared light: heroes who fight near each other get 15% more experience for every hero beside them, up to 60%.",
+        "The world tier can be changed while friends are in your world. The host chooses, everyone comes along. Everyone needs the level for it.",
+        "Trade with everyone in your world from anywhere, and look at their gear: Esc > Party.",
+        "The leaderboard compares your heroes with everyone you have played with: runestones, level, great lanterns and foes."
+      ],
+      "title_de": "Zusammen spielen",
+      "changes_de": [
+        "Gemeinsames Licht: Wer nah beieinander kämpft, bekommt für jeden Helden daneben 15 % mehr Erfahrung, höchstens 60 %.",
+        "Die Weltstufe lässt sich jetzt ändern, während Freunde in deiner Welt sind. Der Gastgeber wählt, und alle kommen mit. Jeder braucht die nötige Stufe.",
+        "Handle von überall mit allen in deiner Welt und sieh dir ihre Ausrüstung an: Esc > Party.",
+        "Die Bestenliste vergleicht deine Helden mit allen, mit denen du gespielt hast: Runensteine, Stufe, große Laternen und Gegner."
+      ]
+    },
+    {
       "version": "0.12.1",
       "date": "2027-01-02",
       "title": "The Minimap",
