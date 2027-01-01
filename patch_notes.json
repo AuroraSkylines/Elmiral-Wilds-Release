@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.12.1",
+      "date": "2027-01-02",
+      "title": "The Minimap",
+      "changes": [
+        "A square minimap shows the world around you: the way to your goal, shops, waypoints, dungeons, lords, events, foes, chests and good finds.",
+        "Everyone in your group is on it. Who is far away shows as an arrow with a name at the edge.",
+        "The minimap stands at the top right, your quests at the bottom right. Settings > HUD & map: put both wherever you like, freely or at ready-made places, with the mouse, the keyboard or the controller.",
+        "Size, view and opacity of the minimap can be set. N or the quick wheel changes how far it looks."
+      ],
+      "title_de": "Die Minimap",
+      "changes_de": [
+        "Eine eckige Minimap zeigt die Welt um dich herum: den Weg zu deinem Ziel, Läden, Wegpunkte, Dungeons, Herrscher, Ereignisse, Gegner, Truhen und gute Funde.",
+        "Deine ganze Gruppe ist darauf zu sehen. Wer weit weg ist, steht als Pfeil mit Namen am Rand.",
+        "Die Minimap steht oben rechts, deine Quests stehen unten rechts. Einstellungen > HUD & Karte: Platziere beides, wo du willst, frei oder auf festen Plätzen, mit Maus, Tastatur oder Controller.",
+        "Größe, Ansicht und Deckkraft der Minimap sind einstellbar. N oder das Schnellrad ändert, wie weit sie reicht."
+      ]
+    },
+    {
       "version": "0.12.0",
       "date": "2027-01-01",
       "title": "A Story for the Whole World",
