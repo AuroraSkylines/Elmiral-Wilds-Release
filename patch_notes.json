@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "version": "0.10.2",
+      "date": "2027-01-01",
+      "title": "UI Scale on the Controller",
+      "changes": [
+        "The UI scale can be set with the controller and the keyboard now. Every step shows at once."
+      ],
+      "title_de": "UI-Skalierung am Controller",
+      "changes_de": [
+        "Die UI-Skalierung lässt sich jetzt mit Controller und Tastatur einstellen. Jeder Schritt ist sofort zu sehen."
+      ]
+    },
+    {
       "version": "0.10.1",
       "date": "2027-01-01",
       "title": "Gamepad, all of it",
