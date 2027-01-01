@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "version": "0.10.3",
+      "date": "2027-01-01",
+      "title": "A Calm Town",
+      "changes": [
+        "Everything about Christmas is gone: the tree, the strings of lights, the presents, the snowmen and the snow.",
+        "The town is calm now: the lamps burn without flickering or sparks.",
+        "The fountain, the water and the waypoint move slowly. There is less smoke in the air.",
+        "People, animals and heroes stand calmly instead of bobbing up and down.",
+        "The life bar lies still and moves only when something happens. The lanterns at the skill bar no longer swing."
+      ],
+      "title_de": "Ruhige Stadt",
+      "changes_de": [
+        "Alles Weihnachtliche ist weg: der Baum, die Lichterketten, die Geschenke, die Schneemänner und der Schnee.",
+        "Die Stadt ist jetzt ruhig: Die Laternen brennen ohne Flackern und Funken.",
+        "Brunnen, Wasser und Wegpunkt bewegen sich langsam. Es ist weniger Rauch in der Luft.",
+        "Leute, Tiere und Helden stehen ruhig da, statt auf und ab zu wippen.",
+        "Der Lebensbalken liegt ruhig und bewegt sich nur, wenn etwas passiert. Die Laternen an der Fähigkeitenleiste schwingen nicht mehr."
+      ]
+    },
+    {
       "version": "0.10.2",
       "date": "2027-01-01",
       "title": "UI Scale on the Controller",
