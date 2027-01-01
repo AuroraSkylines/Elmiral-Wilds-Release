@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "version": "1.1.0",
+      "date": "2027-01-02",
+      "title": "Your Own Screen",
+      "changes": [
+        "HUD editor: see every part of the screen as a ghost and move it wherever you like, with mouse, keyboard or controller. Esc > HUD Editor.",
+        "Every part has its own size and can be hidden. While you drag, parts line up with each other and with the middle of the screen.",
+        "One button puts a single part or everything back to how it was."
+      ],
+      "title_de": "Dein eigener Bildschirm",
+      "changes_de": [
+        "HUD-Editor: Sieh jedes Teil der Anzeige als Geisterfenster und schieb es, wohin du willst, mit Maus, Tastatur oder Controller. Esc > HUD-Editor.",
+        "Jedes Teil hat seine eigene Größe und lässt sich ausblenden. Beim Ziehen richten sich die Teile aneinander und an der Bildschirmmitte aus.",
+        "Ein Knopf setzt ein einzelnes Teil oder alles auf den Anfang zurück."
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "2027-01-02",
       "title": "Playing Together",
