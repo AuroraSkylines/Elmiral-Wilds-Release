@@ -1,7 +1,7 @@
 {
   "format": 1,
   "game": {
-    "version": "0.11.0",
+    "version": "0.12.0",
     "files": [
       {
         "path": "ElmiralWilds.exe",
@@ -13,11 +13,11 @@
       },
       {
         "path": "ElmiralWilds.pck",
-        "size": 86495324,
-        "sha256": "70750b3c7ec564432803f14ceebfdc3dba79d0519c9fd72590c4c4339585978c",
-        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.11.0/ElmiralWilds.pck.gz",
-        "packed_size": 78742931,
-        "packed_sha256": "68aba20a2efa17ed7594e4b014f97e6170c0eb4c69a551fa15ce5f5f221abe5a"
+        "size": 86573400,
+        "sha256": "a385b89baad1e0312e68e97e1603388803651fe4065b7dd1b3a05c3ae3fd7cf9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Elmiral-Wilds-Release/main/game/0.12.0/ElmiralWilds.pck.gz",
+        "packed_size": 78767890,
+        "packed_sha256": "9e02a0fb250cf3c0151db7dcfbc68f9c9840d4a83966cbde1e8c657fac4d9326"
       },
       {
         "path": "LIESMICH.txt",

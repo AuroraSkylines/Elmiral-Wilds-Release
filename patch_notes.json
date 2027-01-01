@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "version": "0.12.0",
+      "date": "2027-01-01",
+      "title": "A Story for the Whole World",
+      "changes": [
+        "The story leads through the whole world now: all sixteen lands and all eight towns, one after the other, in the order of their levels.",
+        "The plate at the top shows the way to whoever waits for you with the next part of the story.",
+        "You decide the fate of a lord right where he fell. Before, the story stood still until you started the game again.",
+        "Every lord has something to say when he falls for the first time.",
+        "The lords of the lands are real fights now. They used to fall in 15 to 20 seconds, now they hold out about three times as long and hit a little less hard.",
+        "Fixed: a lord could get stuck at the border of his place, heal and never be hurt again.",
+        "New quests on the board: dungeons, events beside the road, foes with glowing names and shrines. Only lands that fit your level are offered.",
+        "Seven new achievements, some with titles. Achievements that could not be earned in the open world are gone.",
+        "The weekly challenges without potions or without falling start anew with every lord.",
+        "The arrow on the plate at the top leads around rock, houses and water now. At 45 places it pointed right at a wall.",
+        "The name of a land no longer shows again and again when you walk to and fro at its border.",
+        "The intro starts only when everything is loaded. Picture, sound and music begin together now, and its first cuts are no longer hidden in the dark.",
+        "Gear that drops fits the land and your hero: at most two levels above. No more level 12 finds in a land of level 2 to 4."
+      ],
+      "title_de": "Eine Geschichte für die ganze Welt",
+      "changes_de": [
+        "Die Geschichte führt jetzt durch die ganze Welt: alle sechzehn Länder und alle acht Städte, eines nach dem anderen, in der Reihenfolge ihrer Stufen.",
+        "Die Tafel oben zeigt dir den Weg zu jedem, der mit dem nächsten Teil der Geschichte auf dich wartet.",
+        "Über das Schicksal eines Herrn entscheidest du direkt dort, wo er gefallen ist. Vorher stand die Geschichte still, bis du das Spiel neu gestartet hast.",
+        "Jeder Herr hat etwas zu sagen, wenn er zum ersten Mal fällt.",
+        "Die Herren der Länder sind jetzt richtige Kämpfe. Bisher fielen sie in 15 bis 20 Sekunden, jetzt halten sie etwa dreimal so lange durch und schlagen dafür etwas schwächer zu.",
+        "Behoben: Ein Herr konnte am Rand seines Platzes hängen bleiben, sich heilen und war dann nicht mehr zu verletzen.",
+        "Neue Aufträge am Brett: Dungeons, Ereignisse am Wegrand, Gegner mit leuchtendem Namen und Schreine. Angeboten werden nur Länder, die zu deiner Stufe passen.",
+        "Sieben neue Erfolge, manche mit Titel. Erfolge, die man in der offenen Welt gar nicht schaffen konnte, sind weg.",
+        "Die Wochenaufgaben ohne Trank oder ohne zu fallen beginnen bei jedem Herrn neu.",
+        "Der Pfeil auf der Tafel oben führt jetzt um Felsen, Häuser und Wasser herum. An 45 Stellen zeigte er genau gegen eine Wand.",
+        "Der Name eines Landes erscheint nicht mehr ständig neu, wenn du an seiner Grenze hin und her läufst.",
+        "Das Intro startet erst, wenn alles geladen ist. Bild, Ton und Musik beginnen jetzt zusammen, und die ersten Szenen gehen nicht mehr im Dunkeln unter.",
+        "Ausrüstung, die fällt, passt zum Gebiet und zu deinem Helden: höchstens zwei Stufen darüber. Keine Funde für Stufe 12 mehr in einem Gebiet für Stufe 2 bis 4."
+      ]
+    },
+    {
       "version": "0.11.0",
       "date": "2027-01-01",
       "title": "Real Towns",
