@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "version": "0.8.0",
+      "date": "2027-01-01",
+      "title": "Loot That Bites",
+      "changes": [
+        "Every Legendary and Mythic weapon now changes your second skill, and every such helmet, hood, or hat your first one. You see it at once: rocks and ice break out of the ground, blades of light fall, meteors and lightning follow.",
+        "Forty of them: each of the 20 paths has its own two, and Mythics are stronger. The item card tells you what it does for your hero.",
+        "Legendary armor answers blows with a ring of golden thorns or ice. The Eye of the Abyss makes your second skill burst around you.",
+        "Reroll at the weaponsmith (Star Forge): pick one random value of a piece, pay Star Dust and gold, and choose between the old value and two new ones. Each piece: one value, as often as you like.",
+        "Loot filter (Settings, Gameplay): on request it also hides gear weaker than what you wear. Hidden pieces are almost invisible and stay on the ground.",
+        "Phoenix gear saves you from a deadly blow every 3 minutes instead of only once.",
+        "Fixed: wishes from your wish list also come true when the piece has random values.",
+        "Everyone in the same world needs version 0.8.0."
+      ],
+      "title_de": "Beute mit Biss",
+      "changes_de": [
+        "Jede legendäre und mythische Waffe verändert jetzt deine zweite Fähigkeit, und jeder solche Helm, jede Kapuze und jeder Hut deine erste. Du siehst es sofort: Felsen und Eis brechen aus dem Boden, Lichtklingen fallen, Meteore und Blitze folgen.",
+        "Vierzig Stück: Jeder der 20 Wege hat seine eigenen zwei, und mythische sind stärker. Die Karte des Gegenstands sagt dir, was er für deinen Helden tut.",
+        "Legendäre Rüstungen antworten auf Treffer mit einem Ring aus goldenen Dornen oder Eis. Das Auge des Abgrunds lässt deine zweite Fähigkeit rund um dich explodieren.",
+        "Neu würfeln beim Waffenschmied (Sternenschmiede): Wähle einen Zufallswert eines Stücks, zahle Sternenstaub und Gold und entscheide dich zwischen dem alten Wert und zwei neuen. Je Stück ein Wert, so oft du willst.",
+        "Beutefilter (Einstellungen, Spiel): Auf Wunsch blendet er auch Ausrüstung aus, die schwächer ist als deine. Ausgeblendete Stücke sind fast unsichtbar und bleiben liegen.",
+        "Phönix-Ausrüstung rettet dich alle 3 Minuten vor einem tödlichen Schlag statt nur ein einziges Mal.",
+        "Behoben: Wünsche von deiner Wunschliste erfüllen sich auch, wenn das Stück Zufallswerte hat.",
+        "Alle in derselben Welt brauchen Version 0.8.0."
+      ]
+    },
+    {
       "version": "0.7.0",
       "date": "2027-01-01",
       "title": "Runestones",
