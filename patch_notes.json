@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "version": "0.9.0",
+      "date": "2027-01-01",
+      "title": "A Living World",
+      "changes": [
+        "Something happens beside the road: caravans under attack, captives in foe camps, stone circles that want to be held, and treasure goblins that run off with their gold. The plate at the top shows the way.",
+        "16 dungeons with an entrance: walk into the arch in the rock, and out again at the other end. In the last room waits a lord, and clearing each one for the first time brings a reward.",
+        "The world boss of the week waits in the star crater in the Heart of the Star. It changes every week, comes back 20 minutes after it fell, and your first victory of the week brings 4,000 gold and 2 gems.",
+        "14 new foes in the lands that had few kinds, and camps now fight as a team: shields in front, archers behind, hunters from the side.",
+        "Every zone boss has a new attack on Nightmare: spirals, sun crosses, and rings with a gap to slip through.",
+        "The map shows dungeons, events and the world boss. Point at a boss to see its own treasures.",
+        "More camps in the Lantern Woods.",
+        "Fixed: foes that appeared on the same spot no longer vanish from the world, and foes behind rocks find their way to you.",
+        "Fixed: whoever joins a friend's world now sees opened chests, open rune maps and the running events at once.",
+        "Everyone in the same world needs version 0.9.0."
+      ],
+      "title_de": "Eine lebendige Welt",
+      "changes_de": [
+        "Am Wegrand passiert etwas: überfallene Karawanen, Gefangene in Gegnerlagern, Steinkreise, die du halten musst, und Schatzgoblins, die mit ihrem Gold davonlaufen. Die Tafel oben zeigt den Weg.",
+        "16 Dungeons mit Eingang: Lauf in den Torbogen im Fels hinein und durch das Tageslicht wieder hinaus. Im letzten Raum wartet ihr Herr, und jeder bringt beim ersten Mal eine Belohnung.",
+        "Der Weltboss der Woche wartet im Sternenkrater im Herz des Sterns. Jede Woche ist es ein anderer, 20 Minuten nach seinem Fall kehrt er zurück, und dein erster Sieg der Woche bringt 4.000 Gold und 2 Edelsteine.",
+        "14 neue Gegner für die Gebiete mit wenigen Arten, und die Lager kämpfen jetzt als Gruppe: Schilde vorn, Schützen dahinter, Jäger von der Seite.",
+        "Jeder Zonenboss hat auf Alptraum einen neuen Angriff: Spiralen, Sonnenkreuze und Ringe mit einer Lücke zum Durchschlüpfen.",
+        "Die Karte zeigt Dungeons, Ereignisse und den Weltboss. Zeig auf einen Boss, um seine eigenen Schätze zu sehen.",
+        "Mehr Lager im Laternenwald.",
+        "Behoben: Gegner, die auf demselben Fleck erschienen, verschwinden nicht mehr aus der Welt, und Gegner hinter Felsen finden den Weg zu dir.",
+        "Behoben: Wer der Welt eines Freundes beitritt, sieht geöffnete Truhen, offene Runenkarten und laufende Ereignisse sofort.",
+        "Alle in derselben Welt brauchen Version 0.9.0."
+      ]
+    },
+    {
       "version": "0.8.0",
       "date": "2027-01-01",
       "title": "Loot That Bites",
