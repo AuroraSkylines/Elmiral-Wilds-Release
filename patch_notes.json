@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "version": "0.11.0",
+      "date": "2027-01-01",
+      "title": "Real Towns",
+      "changes": [
+        "The seven towns of the lands are real towns now, each built in its own way: domes in Sunstep, a fortress in Emberwatch, crystal roofs in Glasshollow, log halls in Frosthearth, copper domes in Northlight, striped tents in Duskmarket, houses on stilts in Lastlight.",
+        "Every town has its landmark: the sun temple, the watch fire, the fallen star, the hearth hall, the observatory, the moon tree and the lighthouse.",
+        "Streets, gates, homes and a place of its own in every town: an oasis, a drill yard, a crystal garden, a frozen lake, a warm spring, a night market and a harbour. The shops stand where they always stood.",
+        "People live there and walk the streets. Some of what they say is worth hearing.",
+        "Names show only when you are near. Until then you see the board of the shop."
+      ],
+      "title_de": "Echte Städte",
+      "changes_de": [
+        "Die sieben Städte der Länder sind jetzt richtige Städte, jede auf ihre Art gebaut: Kuppeln in Sunstep, eine Festung in Emberwatch, Kristalldächer in Glasshollow, Blockhallen in Frosthearth, Kupferkuppeln in Northlight, gestreifte Zelte in Duskmarket, Häuser auf Stelzen in Lastlight.",
+        "Jede Stadt hat ihr Wahrzeichen: Sonnentempel, Wachfeuer, gefallener Stern, Herdhalle, Sternwarte, Mondbaum und Leuchtturm.",
+        "Straßen, Tore, Wohnhäuser und ein eigener Ort in jeder Stadt: Oase, Übungsplatz, Kristallgarten, gefrorener See, warme Quelle, Nachtmarkt und Hafen. Die Läden stehen, wo sie immer standen.",
+        "Dort leben Leute und laufen durch die Straßen. Manches, was sie sagen, lohnt sich zu hören.",
+        "Namen siehst du nur noch aus der Nähe. Vorher siehst du das Schild des Ladens."
+      ]
+    },
+    {
       "version": "0.10.3",
       "date": "2027-01-01",
       "title": "A Calm Town",
