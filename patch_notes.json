@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "version": "0.10.1",
+      "date": "2027-01-01",
+      "title": "Gamepad, all of it",
+      "changes": [
+        "The gamepad reaches everything now: hold X for the quick wheel, point with a stick and let go. Way home, adventure book, jump to a friend, character, journal and more.",
+        "The big map works with the gamepad: the aiming stick moves a cursor, A chooses, LB and RB zoom, B closes.",
+        "New in Settings > Controls > Gamepad: trigger pull point, swapped sticks, aiming where you walk, playing in the background, vibration for each kind of moment, and a test button.",
+        "Every action works on every button and trigger, and a pull of a trigger counts only once. The menu always keeps its button.",
+        "Holding the D-pad or stick walks on through menus. New vibrations: level up, journeys, a fish on the line."
+      ],
+      "title_de": "Controller komplett",
+      "changes_de": [
+        "Der Controller erreicht jetzt alles: X halten öffnet das Schnellrad, mit dem Stick zeigen und loslassen. Zur Stadt, Abenteuerbuch, zum Mitspieler springen, Charakter, Tagebuch und mehr.",
+        "Die große Karte klappt mit dem Controller: Der Ziel-Stick bewegt einen Zeiger, A wählt, LB und RB zoomen, B schließt.",
+        "Neu unter Einstellungen > Steuerung > Gamepad: Druckpunkt der Trigger, Sticks tauschen, in Laufrichtung zielen, im Hintergrund spielen, Vibration für jede Art von Moment und ein Testknopf.",
+        "Jede Aktion geht auf jede Taste und jeden Trigger, und ein Zug am Trigger zählt nur einmal. Das Menü behält immer seine Taste.",
+        "Steuerkreuz oder Stick gehalten läuft in Menüs weiter. Neue Vibrationen: Stufenaufstieg, Reisen, ein Fisch an der Angel."
+      ]
+    },
+    {
       "version": "0.10.0",
       "date": "2027-01-01",
       "title": "Arriving",
