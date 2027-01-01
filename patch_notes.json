@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.6.0",
+      "date": "2027-01-01",
+      "title": "Into the Saddle",
+      "changes": [
+        "Mounts: from level 10 on a horse comes when you press F (gamepad: Y) and carries you 50% faster through the world.",
+        "Four faster ones at the beast keepers in the towns: the wolf Nightfang, the boar Cinderback, the ice stag Rimehorn, and the Titanling.",
+        "You get off as soon as you attack, dash, or take a hit. Your friends see you ride, too.",
+        "Everyone in the same world needs version 0.6.0."
+      ],
+      "title_de": "In den Sattel",
+      "changes_de": [
+        "Reittiere: Ab Stufe 10 kommt ein Pferd, wenn du F drückst (Gamepad: Y), und trägt dich 50% schneller durch die Welt.",
+        "Vier schnellere gibt es bei den Tierhütern in den Städten: den Wolf Nachtfang, den Keiler Glutrücken, den Eishirsch Reifhorn und den Titanling.",
+        "Du steigst ab, sobald du angreifst, ausweichst oder getroffen wirst. Auch deine Freunde sehen dich reiten.",
+        "Alle in derselben Welt brauchen Version 0.6.0."
+      ]
+    },
+    {
       "version": "0.5.1",
       "date": "2027-01-01",
       "title": "The Hand of the Titan",
