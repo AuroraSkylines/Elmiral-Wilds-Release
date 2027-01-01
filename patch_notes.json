@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "version": "0.4.0",
+      "date": "2027-01-01",
+      "title": "A Town for Every Land",
+      "changes": [
+        "This version does not play together with 0.3.0. Everyone in a world needs 0.4.0.",
+        "Seven new towns: every two zones there is now a town of its own, built in the style of its land. Sunstep, Emberwatch, Glasshollow, Frosthearth, Northlight, Duskmarket and Lastlight.",
+        "The towns are small, every shop is in the same place in each of them, and a sign beside every name shows what you get there. Each town has its own people, and each of them has a job: weapons and armor, potions, rings and gems, vault, slot upgrades, companions and a quest board.",
+        "The smiths and jewelers sell gear for the level of their land, up to level 28.",
+        "The person for maps and roads tells you where to go next and draws the roads of the land on your map. In Lantern Cross that is Elder Maren.",
+        "Side quests are now given in the town next to their target, and there are six new ones.",
+        "The story travels with you: some of its characters now wait for you in the new towns. A golden mark on the map shows where.",
+        "The map shows every land with its levels from the start. The one that fits you is marked in gold, with the way there.",
+        "An arrow at the top of the screen leads you along the roads to the land for your level. Click another land on the map to go there instead.",
+        "Return to town: press T or use the Esc menu, stand still for a moment, and you are back in the town of that land. Not during a fight, and the way out is still on foot.",
+        "You start in the last town you visited. Friends who join you appear in the town nearest to you.",
+        "Towns are safe: foes turn back at the gates.",
+        "Long item texts no longer push the prices and the sell buttons of a shop out of its window.",
+        "Auto-sell in town works again, and the chosen world tier is kept after a restart."
+      ],
+      "title_de": "Eine Stadt für jedes Land",
+      "changes_de": [
+        "Diese Version spielt nicht mit 0.3.0 zusammen. Alle in einer Welt brauchen 0.4.0.",
+        "Sieben neue Städte: Alle zwei Gebiete gibt es jetzt eine eigene Stadt im Stil ihrer Gegend. Sunstep, Emberwatch, Glasshollow, Frosthearth, Northlight, Duskmarket und Lastlight.",
+        "Die Städte sind klein, jeder Laden steht überall am selben Platz, und ein Schild neben jedem Namen zeigt, was es dort gibt. Jede Stadt hat eigene Leute, und alle haben eine Aufgabe: Waffen und Rüstung, Tränke, Ringe und Edelsteine, Tresor, Platzverbesserungen, Begleiter und ein Questbrett.",
+        "Schmiede und Juweliere verkaufen Ausrüstung passend zur Stufe ihrer Gegend, bis Stufe 28.",
+        "Wer in der Stadt für Karte und Wege zuständig ist, sagt dir, wohin es weitergeht, und zeichnet dir die Straßen der Gegend in die Karte ein. In Lantern Cross macht das der Älteste Maren.",
+        "Nebenquests bekommst du jetzt in der Stadt bei ihrem Ziel, und es gibt sechs neue.",
+        "Die Geschichte reist mit: Einige ihrer Figuren warten jetzt in den neuen Städten auf dich. Ein goldenes Zeichen auf der Karte zeigt, wo.",
+        "Die Karte zeigt von Anfang an jedes Gebiet mit seinen Stufen. Das passende für dich ist golden markiert, mit dem Weg dorthin.",
+        "Ein Pfeil oben im Bild führt dich über die Straßen zum Gebiet für deine Stufe. Klick auf der Karte ein anderes Gebiet an, wenn du lieber dorthin willst.",
+        "Zurück in die Stadt: Drück T oder nutze das Esc-Menü, bleib kurz stehen, und du bist wieder in der Stadt dieser Gegend. Nicht im Kampf, und hinaus geht es weiter zu Fuß.",
+        "Du startest in der Stadt, die du zuletzt besucht hast. Freunde, die dazukommen, erscheinen in der Stadt, die dir am nächsten ist.",
+        "Städte sind sicher: Gegner kehren an den Toren um.",
+        "Lange Texte von Gegenständen schieben Preise und Verkaufen-Knöpfe im Laden nicht mehr aus dem Fenster.",
+        "Der automatische Verkauf in der Stadt funktioniert wieder, und die gewählte Weltstufe bleibt nach einem Neustart erhalten."
+      ]
+    },
+    {
       "version": "0.3.0",
       "date": "2026-12-30",
       "title": "Open Roads",
