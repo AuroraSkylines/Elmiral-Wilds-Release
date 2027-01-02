@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "version": "1.2.0",
+      "date": "2027-01-02",
+      "title": "Worth Finding",
+      "changes": [
+        "Rarity now belongs to the piece you find: every kind of gear can be common, uncommon, rare or epic on every level. Rarer pieces are stronger and carry more bonuses.",
+        "Lords, leaders and chests leave the better pieces, and higher world tiers leave more of them. Epic gear stands in a ray of light and rings when it falls.",
+        "Merchants sell plain gear only. The good pieces are out there.",
+        "The arrow always knows something worth doing: a runestone to open, a dungeon you have not cleared, the boss in the star crater or the next world tier.",
+        "In dungeons and runestone maps the arrow and the minimap now lead through the rooms instead of straight through the rock."
+      ],
+      "title_de": "Funde, die sich lohnen",
+      "changes_de": [
+        "Seltenheit gehört jetzt zu dem Stück, das du findest: Jede Ausrüstung gibt es auf jeder Stufe gewöhnlich, ungewöhnlich, selten oder episch. Seltenere Stücke sind stärker und haben mehr Boni.",
+        "Lords, Anführer und Truhen geben die besseren Stücke, höhere Weltstufen noch mehr davon. Epische Ausrüstung steht in einem Lichtstrahl und klingt, wenn sie fällt.",
+        "Händler verkaufen nur noch einfache Ausrüstung. Die guten Stücke findest du draußen.",
+        "Der Pfeil weiß immer etwas, das sich lohnt: einen Runenstein zum Öffnen, einen Dungeon, den du noch nicht geschafft hast, den Boss im Sternenkrater oder die nächste Weltstufe.",
+        "In Dungeons und Runenkarten führen Pfeil und Minimap jetzt durch die Räume statt quer durch den Fels."
+      ]
+    },
+    {
       "version": "1.1.1",
       "date": "2027-01-02",
       "title": "The Way On",
