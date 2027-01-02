@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "1.2.1",
+      "date": "2027-01-02",
+      "title": "Back into the Stone",
+      "changes": [
+        "If you fall in a runestone map, the arrow now leads you back in and shows how many lives are left.",
+        "The first runestone levels are gentler. Maps with one life and ascended bosses only come from level 4 on."
+      ],
+      "title_de": "Zurück in den Stein",
+      "changes_de": [
+        "Fällst du in einer Runenkarte, führt dich der Pfeil jetzt wieder hinein und zeigt, wie viele Leben noch übrig sind.",
+        "Die ersten Runenstufen sind sanfter. Karten mit nur einem Leben und aufgestiegene Bosse kommen erst ab Stufe 4."
+      ]
+    },
+    {
       "version": "1.2.0",
       "date": "2027-01-02",
       "title": "Worth Finding",
