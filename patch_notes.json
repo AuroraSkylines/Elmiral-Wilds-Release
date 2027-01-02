@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "version": "1.1.1",
+      "date": "2027-01-02",
+      "title": "The Way On",
+      "changes": [
+        "Fixed: the arrow stopped short of Captain Otto in Lantern Cross and showed 0 steps, so the story did not go on. It now leads right up to everyone who waits for you.",
+        "Foes leave gear far more often, and a new hero finds the first piece soon. It still fits your level and the land.",
+        "Name, music and goal no longer jump back and forth when you walk along the border of two lands."
+      ],
+      "title_de": "Der Weg geht weiter",
+      "changes_de": [
+        "Behoben: Der Pfeil hörte in Lantern Cross weit vor Hauptmann Otto auf und zeigte 0 Schritte, deshalb ging die Geschichte nicht weiter. Jetzt führt er bis zu jedem, der auf dich wartet.",
+        "Gegner lassen viel öfter Ausrüstung fallen, und ein neuer Held findet bald sein erstes Teil. Sie passt weiter zu deiner Stufe und zum Gebiet.",
+        "Name, Musik und Ziel springen nicht mehr hin und her, wenn du an der Grenze zweier Gebiete entlangläufst."
+      ]
+    },
+    {
       "version": "1.1.0",
       "date": "2027-01-02",
       "title": "Your Own Screen",
